@@ -1,390 +1,335 @@
 # AI-ENABLED JAVA FULL STACK DEVELOPER
-## 90-Day Foundation-to-Project Roadmap
+## 90-Day Roadmap: Beginner to Practical Software Engineer
 
-**Candidate:** Saisri Gandla  
-**Qualification:** B.Tech – Computer Science and Engineering, 2026  
-**Start Date:** 19 December 2026  
-**End Date:** 18 March 2027  
-**Level:** Beginner / Fresher  
-**Primary Goal:** Build strong foundations and become ready to apply for entry-level Java Backend / Full Stack Developer roles.
+**Duration:** December 21, 2026 – March 20, 2027  
+**Target:** Entry-Level Java Backend / Full Stack Developer  
+**Learning approach:** Fundamentals → Independent Coding → Projects → Testing → Deployment → AI Integration
 
 ---
 
-## 1. Mission
+## 1. My Career Objective
 
-Build the technical foundation, practical coding ability and professional development habits required for an entry-level AI-enabled Java Full Stack Developer role.
+My goal is to become an employable Java Full Stack Developer with the ability to build, test, debug, deploy and maintain real-world software applications.
 
-This roadmap prioritises:
-- Independent Java programming and problem-solving.
-- Object-Oriented Programming and Data Structures.
-- SQL, MySQL and JDBC.
-- HTML, CSS, JavaScript and React fundamentals.
-- Spring Boot and REST API development.
-- Database integration, testing and debugging.
-- AI API integration into a Java application.
-- Git, GitHub, deployment and documentation.
-- Technical communication and interview preparation.
+I will not focus only on interview preparation or completing courses.
 
-**Important:** Completing this roadmap does not automatically make someone an experienced professional. The goal is to build demonstrable entry-level competence and a strong foundation for continued growth.
+I will develop the technical and professional skills required to work in a software company, understand changing requirements, solve problems, collaborate with teams and use AI tools responsibly.
 
----
+## 2. Complete Technology Stack
 
-## 2. Technology Stack
-
-| Area | Technologies |
+| Category | Skills |
 |---|---|
 | Programming | Java |
-| Core concepts | OOP, Collections, DSA |
-| Database | MySQL, SQL |
-| Database connectivity | JDBC, Spring Data JPA |
-| Backend | Spring Boot, REST APIs |
-| Frontend | HTML, CSS, JavaScript, React |
-| API testing | Postman |
-| Testing | JUnit, Mockito basics |
-| AI integration | External LLM API, prompt design, response handling |
+| Core concepts | OOP, Collections, Exceptions, Generics |
+| Problem solving | DSA, Algorithms, Complexity basics |
+| Database | MySQL, SQL, PostgreSQL basics |
+| Connectivity | JDBC |
+| Backend | Spring Boot, Spring MVC, Spring Data JPA |
+| API | REST API, HTTP, JSON |
+| Frontend | HTML, CSS, JavaScript |
+| UI development | React |
+| Testing | JUnit, Mockito basics, Postman |
+| Build tools | Maven |
 | Version control | Git, GitHub |
-| Build tool | Maven |
-| Development environment | VS Code / Java IDE |
-| Deployment | One beginner-friendly hosting platform |
+| Security | Authentication, Authorization, Password Hashing |
+| Deployment | Linux basics, Docker, CI/CD basics |
+| Cloud | AWS or Azure fundamentals |
+| AI development | LLM APIs, Prompt Engineering, JSON Output, RAG fundamentals |
+| Professional skills | Debugging, Documentation, Communication, Teamwork |
+
+## 3. The 90-Day Learning Plan
+
+### PHASE 1: Core Java Foundations
+**Days 1–14 | December 21 – January 3**
+
+- Day 1: Methods, parameters and return values revision
+- Day 2: Method overloading and method calling
+- Day 3: Local variables, scope and static keyword
+- Day 4: Type conversion and manual typecasting
+- Day 5: Byte, short, int, long, float and double
+- Day 6: Arrays – declaration, initialization and access
+- Day 7: Array iteration and practical problems
+- Day 8: Searching elements in arrays
+- Day 9: Strings and String methods
+- Day 10: String comparison and manipulation
+- Day 11: StringBuilder and StringBuffer basics
+- Day 12: Methods + Arrays + Strings combined problems
+- Day 13: Independent coding assessment
+- Day 14: Revision and debugging assessment
+
+**Deliverable:** Core Java practice repository with independently solved problems.
+
+### PHASE 2: OOP and Advanced Core Java
+**Days 15–28 | January 4 – January 17**
+
+- Day 15: Classes and Objects
+- Day 16: Constructors
+- Day 17: `this` keyword
+- Day 18: Encapsulation
+- Day 19: Inheritance
+- Day 20: Method overriding
+- Day 21: Polymorphism
+- Day 22: Abstraction
+- Day 23: Interfaces
+- Day 24: Static and final keywords
+- Day 25: Exception Handling
+- Day 26: Collections – ArrayList, HashSet, HashMap
+- Day 27: Generics and File Handling basics
+- Day 28: OOP assessment and revision
+
+**Deliverable:** Student Management System – Core Java version.
+
+### PHASE 3: DSA, SQL and JDBC
+**Days 29–42 | January 18 – January 31**
+
+- Day 29: Time and Space Complexity basics
+- Day 30: Linear Search and Binary Search
+- Day 31: Sorting – Bubble, Selection and Insertion
+- Day 32: Recursion basics
+- Day 33: Stack and Queue
+- Day 34: Linked List fundamentals
+- Day 35: Problem-solving assessment
+- Day 36: Database concepts and MySQL installation
+- Day 37: SQL CREATE, INSERT, SELECT
+- Day 38: UPDATE, DELETE, WHERE, ORDER BY
+- Day 39: Aggregate functions and GROUP BY
+- Day 40: JOINS and subqueries
+- Day 41: JDBC connection and CRUD operations
+- Day 42: JDBC + Java mini application
+
+**Deliverable:** Java application connected to MySQL.
+
+### PHASE 4: Web Development
+**Days 43–54 | February 1 – February 12**
+
+- Day 43: HTML structure and semantic elements
+- Day 44: Forms and input validation
+- Day 45: CSS fundamentals
+- Day 46: Box Model, Flexbox
+- Day 47: CSS Grid and responsive design
+- Day 48: JavaScript variables and data types
+- Day 49: Conditions, loops and functions
+- Day 50: Arrays and Objects in JavaScript
+- Day 51: DOM manipulation
+- Day 52: Events and form validation
+- Day 53: JSON and Fetch API
+- Day 54: Frontend mini-project
+
+**Deliverable:** Responsive frontend application.
+
+### PHASE 5: Spring Boot Backend Engineering
+**Days 55–68 | February 13 – February 26**
+
+- Day 55: Spring Framework introduction
+- Day 56: Dependency Injection and IoC
+- Day 57: Spring Boot project setup
+- Day 58: REST API and HTTP methods
+- Day 59: Controller and Service layers
+- Day 60: Repository layer and layered architecture
+- Day 61: Spring Data JPA
+- Day 62: Entity mapping and relationships
+- Day 63: MySQL integration
+- Day 64: CRUD REST APIs
+- Day 65: DTOs and validation
+- Day 66: Exception handling
+- Day 67: Postman API testing
+- Day 68: Backend assessment and debugging
+
+**Deliverable:** Task Management REST API.
+
+### PHASE 6: React and Full Stack Integration
+**Days 69–77 | February 27 – March 7**
+
+- Day 69: React introduction and setup
+- Day 70: Components and JSX
+- Day 71: Props and State
+- Day 72: Events and conditional rendering
+- Day 73: React Forms
+- Day 74: Hooks – useState and useEffect
+- Day 75: API integration with Fetch
+- Day 76: Connect React with Spring Boot
+- Day 77: Full Stack CRUD testing
+
+**Deliverable:** Working Java Spring Boot + React application.
+
+### PHASE 7: Professional Engineering Skills
+**Days 78–84 | March 8 – March 14**
+
+- Day 78: Git fundamentals and GitHub workflow
+- Day 79: Branches, commits, merge and pull requests
+- Day 80: JUnit unit testing
+- Day 81: Mockito basics and integration testing
+- Day 82: Debugging, logs and root cause analysis
+- Day 83: Authentication and authorization basics
+- Day 84: Password hashing, environment variables and secure configuration
+
+**Deliverable:** Tested and version-controlled application.
+
+### PHASE 8: Cloud, Deployment and AI Integration
+**Days 85–90 | March 15 – March 20**
+
+- Day 85: Linux commands and application configuration
+- Day 86: Docker fundamentals and Dockerfile
+- Day 87: Cloud deployment fundamentals and CI/CD overview
+- Day 88: LLM API integration and prompt design
+- Day 89: Structured JSON responses, AI error handling and RAG concepts
+- Day 90: Final assessment, project documentation and deployment review
+
+**Deliverable:** Deployed AI-enabled Full Stack application.
 
 ---
 
-## 3. Daily Study Method
+## 4. Main Capstone Project – TaskFlow AI
 
-### Until 31 January 2027
-Target: approximately 2 hours per day.
+A task management application with AI-powered task assistance.
 
-- 25 minutes – Learn one concept.
-- 70 minutes – Write Java code independently.
-- 15 minutes – Test and debug.
-- 10 minutes – Explain the concept in your own words.
+### Core Features
 
-### From 1 February 2027
-Target: approximately 3–3.5 hours per day.
+1. User registration and login.
+2. Create, update and delete tasks.
+3. Assign task priorities.
+4. Track task status.
+5. Search and filter tasks.
+6. Store task records in MySQL.
+7. REST API using Spring Boot.
+8. React frontend.
+9. Input validation and exception handling.
+10. Unit and integration testing.
 
-- 45 minutes – Concept learning.
-- 90 minutes – Practical development.
-- 30 minutes – Problem-solving.
-- 30 minutes – Project work.
-- 15 minutes – Revision and Git commit.
+### AI Features
 
-Do not count videos watched as completed learning. Count code written, tested and explained.
+1. Generate task descriptions.
+2. Break large tasks into smaller steps.
+3. Suggest task priorities.
+4. Return structured JSON.
+5. Handle API failures and invalid AI responses.
+6. Evaluate AI output before displaying it.
 
----
+### Technology Architecture
 
-# PHASE 1 — CORE JAVA FOUNDATION
-## Days 1–21 | 19 December 2026 – 8 January 2027
+React Frontend → REST API → Spring Boot → Spring Data JPA → MySQL
 
-**Goal:** Become comfortable writing Java methods, arrays and strings independently.
+AI API → Spring Boot AI Integration → Validated AI Response → React UI
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 1 | Dec 19 | Method revision | Correct the `showDetails()` method; practise `void` and return methods. |
-| 2 | Dec 20 | Method parameters | Write addition, subtraction, multiplication and division methods. |
-| 3 | Dec 21 | Return values | Create methods that calculate area, average and maximum. |
-| 4 | Dec 22 | Method overloading | Build overloaded calculator methods. |
-| 5 | Dec 23 | Variable scope | Practise local variables, parameters and class-level variables. |
-| 6 | Dec 24 | Pass-by-value | Demonstrate primitive and reference-variable behaviour. |
-| 7 | Dec 25 | Weekly assessment | Solve 10 method problems without copying solutions. |
-| 8 | Dec 26 | Arrays introduction | Declare, initialise and access arrays. |
-| 9 | Dec 27 | Array traversal | Find sum, average, minimum and maximum. |
-| 10 | Dec 28 | Array searching | Implement linear search. |
-| 11 | Dec 29 | Array manipulation | Reverse an array and find duplicate values. |
-| 12 | Dec 30 | Sorting basics | Implement bubble sort and understand its steps. |
-| 13 | Dec 31 | Two-dimensional arrays | Create and display a matrix; calculate row totals. |
-| 14 | Jan 1 | Array assessment | Complete 10 array problems and explain your logic. |
-| 15 | Jan 2 | String basics | Learn String creation, length and character access. |
-| 16 | Jan 3 | String methods | Practise equals, substring, contains and indexOf. |
-| 17 | Jan 4 | String logic | Reverse a string and check for palindrome. |
-| 18 | Jan 5 | Character counting | Count vowels, consonants, digits and spaces. |
-| 19 | Jan 6 | StringBuilder | Understand mutable strings and basic operations. |
-| 20 | Jan 7 | String problem-solving | Solve anagram, frequency and duplicate-character problems. |
-| 21 | Jan 8 | Foundation assessment | Build a small console program using methods, arrays and strings. |
+## 5. Secondary Project – Student Management System
 
-**Phase 1 evidence:** Java files, 30+ independent practice problems, assessment notes and Git commits.
+Build a console-based Java application first.
 
----
+Features:
+- Add student
+- View students
+- Search by ID
+- Update details
+- Delete records
+- Calculate marks and average
+- Display pass/fail
 
-# PHASE 2 — OOP AND JAVA PROGRAMMING
-## Days 22–42 | 9 January – 29 January 2027
+Upgrade it in stages:
 
-**Goal:** Learn to design programs using classes, objects and reusable components.
+Core Java → OOP → Collections → JDBC → MySQL → Spring Boot REST API.
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 22 | Jan 9 | Classes and objects | Create a Student class with fields and methods. |
-| 23 | Jan 10 | Constructors | Create default and parameterised constructors. |
-| 24 | Jan 11 | `this` and `static` | Practise object variables and static members. |
-| 25 | Jan 12 | Encapsulation | Create a BankAccount class with private fields. |
-| 26 | Jan 13 | Getters and setters | Validate data through setter methods. |
-| 27 | Jan 14 | Inheritance | Create Employee and Manager classes. |
-| 28 | Jan 15 | Method overriding | Demonstrate runtime polymorphism. |
-| 29 | Jan 16 | Polymorphism | Practise parent references and child objects. |
-| 30 | Jan 17 | Abstraction | Create abstract classes and implement methods. |
-| 31 | Jan 18 | Interfaces | Create payment or notification interfaces. |
-| 32 | Jan 19 | Packages and access modifiers | Organise classes into packages. |
-| 33 | Jan 20 | Exception handling | Practise try, catch and finally. |
-| 34 | Jan 21 | Custom exceptions | Create an InvalidAmountException. |
-| 35 | Jan 22 | Collections introduction | Learn ArrayList and its common operations. |
-| 36 | Jan 23 | HashSet and HashMap | Build unique-item and key-value examples. |
-| 37 | Jan 24 | Collections practice | Create a contact management program. |
-| 38 | Jan 25 | Generics | Create a simple generic class and method. |
-| 39 | Jan 26 | File handling | Read and write basic text files. |
-| 40 | Jan 27 | Mini-project design | Design a Student Management System. |
-| 41 | Jan 28 | Mini-project development | Implement add, view, search and delete operations. |
-| 42 | Jan 29 | OOP assessment | Refactor, test and explain the project architecture. |
+## 6. Daily Study Rules
 
-**Phase 2 evidence:** Student Management System, Contact Management program, OOP exercises and debugging records.
+Every coding session must follow:
 
----
+1. Understand the concept.
+2. Write code independently.
+3. Run the program.
+4. Test different inputs.
+5. Identify errors.
+6. Debug and fix them.
+7. Explain the code in simple English.
+8. Commit completed work to GitHub.
 
-# PHASE 3 — DSA, SQL AND JDBC
-## Days 43–56 | 30 January – 12 February 2027
+**No blind copying. No skipping fundamentals.**
 
-**Goal:** Develop problem-solving ability and connect Java with a relational database.
+## 7. AI Usage Policy
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 43 | Jan 30 | DSA introduction | Understand data structures and time complexity basics. |
-| 44 | Jan 31 | Searching | Practise linear and binary search. |
-| 45 | Feb 1 | Sorting | Implement selection and insertion sort. |
-| 46 | Feb 2 | Recursion | Solve factorial and Fibonacci problems. |
-| 47 | Feb 3 | Stack and Queue | Implement basic stack and queue operations. |
-| 48 | Feb 4 | Linked List | Understand nodes and basic insertion. |
-| 49 | Feb 5 | DSA assessment | Solve 8 problems and record mistakes. |
-| 50 | Feb 6 | Database fundamentals | Understand tables, rows, columns and relationships. |
-| 51 | Feb 7 | SQL CRUD | Practise INSERT, SELECT, UPDATE and DELETE. |
-| 52 | Feb 8 | SQL constraints | Practise primary key, foreign key, unique and not null. |
-| 53 | Feb 9 | SQL joins | Practise INNER JOIN and LEFT JOIN. |
-| 54 | Feb 10 | SQL aggregation | Practise COUNT, SUM, AVG, GROUP BY and HAVING. |
-| 55 | Feb 11 | JDBC fundamentals | Connect Java to MySQL using JDBC. |
-| 56 | Feb 12 | JDBC CRUD | Build a Java application that stores and retrieves records. |
+AI is a development assistant, not a replacement for understanding.
 
-**Phase 3 evidence:** SQL scripts, database schema, JDBC connection and working CRUD operations.
+I will use AI to:
+- Understand unfamiliar concepts.
+- Get debugging hints.
+- Review my code.
+- Generate test cases.
+- Understand documentation.
+- Explore alternative implementations.
 
----
+I will not submit AI-generated code that I cannot explain or test.
 
-# PHASE 4 — WEB DEVELOPMENT FOUNDATION
-## Days 57–68 | 13 February – 24 February 2027
+## 8. Corporate Readiness Skills
 
-**Goal:** Understand how the browser communicates with a backend application.
+Throughout the 90 days, practise:
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 57 | Feb 13 | HTML fundamentals | Build a structured webpage. |
-| 58 | Feb 14 | HTML forms | Create a task entry form. |
-| 59 | Feb 15 | CSS fundamentals | Style the form and page layout. |
-| 60 | Feb 16 | CSS Flexbox | Build a responsive navigation and card layout. |
-| 61 | Feb 17 | CSS Grid and responsive design | Create a responsive dashboard layout. |
-| 62 | Feb 18 | JavaScript basics | Learn variables, data types and operators. |
-| 63 | Feb 19 | JavaScript conditions and loops | Solve small programming exercises. |
-| 64 | Feb 20 | JavaScript functions and arrays | Build reusable functions and array operations. |
-| 65 | Feb 21 | DOM manipulation | Add and remove tasks dynamically. |
-| 66 | Feb 22 | Events and forms | Validate user input. |
-| 67 | Feb 23 | JSON and Fetch API | Understand request and response data. |
-| 68 | Feb 24 | Frontend assessment | Build a small task dashboard using HTML, CSS and JavaScript. |
+- Understanding project requirements.
+- Breaking tasks into smaller units.
+- Estimating development time.
+- Reporting blockers early.
+- Writing meaningful Git commits.
+- Reading error messages.
+- Reviewing code.
+- Writing documentation.
+- Communicating technical problems clearly.
+- Accepting feedback and improving code.
+- Handling changing requirements.
+- Taking ownership of assigned tasks.
 
-**Phase 4 evidence:** Responsive frontend and JavaScript-based task dashboard.
+## 9. GitHub Repository Structure
 
----
+```text
+AI-JAVA-FULLSTACK-90-DAYS/
+│
+├── 01-CORE-JAVA/
+├── 02-OOP/
+├── 03-DSA/
+├── 04-SQL-JDBC/
+├── 05-HTML-CSS-JAVASCRIPT/
+├── 06-SPRING-BOOT/
+├── 07-REACT/
+├── 08-TESTING-DEBUGGING/
+├── 09-DOCKER-CLOUD/
+├── 10-AI-INTEGRATION/
+│
+├── PROJECT-1-STUDENT-MANAGEMENT/
+├── PROJECT-2-TASKFLOW-AI/
+│
+└── README.md
+```
 
-# PHASE 5 — SPRING BOOT BACKEND DEVELOPMENT
-## Days 69–80 | 25 February – 8 March 2027
+## 10. Final 90-Day Success Criteria
 
-**Goal:** Develop a structured REST API using Java and Spring Boot.
+By the end of this roadmap, I should be able to:
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 69 | Feb 25 | Spring and Spring Boot | Understand framework purpose and project structure. |
-| 70 | Feb 26 | Dependency Injection | Build a simple service using constructor injection. |
-| 71 | Feb 27 | REST API basics | Create a basic Spring Boot controller. |
-| 72 | Feb 28 | HTTP methods and status codes | Implement GET and POST endpoints. |
-| 73 | Mar 1 | Layered architecture | Separate controller, service and repository responsibilities. |
-| 74 | Mar 2 | Spring Data JPA | Connect Spring Boot to MySQL. |
-| 75 | Mar 3 | Entity and Repository | Create Task entity and repository. |
-| 76 | Mar 4 | CRUD API | Implement create, read, update and delete operations. |
-| 77 | Mar 5 | DTO and validation | Validate incoming task requests. |
-| 78 | Mar 6 | Exception handling | Implement consistent API error responses. |
-| 79 | Mar 7 | Postman testing | Test successful and unsuccessful API requests. |
-| 80 | Mar 8 | Backend assessment | Demonstrate TaskFlow REST API and explain its layers. |
+- Write Java programs independently.
+- Explain and apply OOP.
+- Solve beginner-level DSA problems.
+- Write SQL queries and use JDBC.
+- Develop Spring Boot REST APIs.
+- Build a basic React frontend.
+- Connect frontend, backend and database.
+- Write basic unit and integration tests.
+- Debug common application problems.
+- Implement basic security practices.
+- Use Git and GitHub professionally.
+- Understand Docker and cloud deployment.
+- Integrate an LLM API into an application.
+- Explain and demonstrate my projects.
+- Understand a development task and deliver a working solution.
 
-**Phase 5 evidence:** TaskFlow backend, MySQL integration, tested REST endpoints and API documentation.
+**Important:** Completing this roadmap does not guarantee a job or make me an expert in every technology. It should give me a practical foundation to apply for suitable internships and entry-level developer roles, then continue improving through real project work.
 
 ---
 
-# PHASE 6 — FULL STACK + AI INTEGRATION
-## Days 81–90 | 9 March – 18 March 2027
+## MY COMMITMENT
 
-**Goal:** Connect frontend, backend and an AI feature into one demonstrable application.
+I am a 2026 CSE graduate starting from the fundamentals.
 
-| Day | Date | Topic | Practical assignment |
-|---|---|---|---|
-| 81 | Mar 9 | React introduction | Create a React application and understand components. |
-| 82 | Mar 10 | Props and state | Build task components and state updates. |
-| 83 | Mar 11 | Forms and events | Create a task creation form in React. |
-| 84 | Mar 12 | Frontend-backend integration | Connect React to TaskFlow REST APIs. |
-| 85 | Mar 13 | AI integration fundamentals | Understand LLM APIs, prompts, JSON responses and API keys. |
-| 86 | Mar 14 | AI feature development | Build an AI-assisted task description or task breakdown feature. |
-| 87 | Mar 15 | AI safety and error handling | Validate AI output, handle API errors and protect credentials. |
-| 88 | Mar 16 | Testing and debugging | Test frontend, backend and database integration. |
-| 89 | Mar 17 | Deployment and documentation | Prepare configuration, README, screenshots and deployment. |
-| 90 | Mar 18 | Final assessment | Demonstrate TaskFlow, explain architecture and complete a mock interview. |
+I will not compare my Day 1 with another developer's fifth year.
 
-**Phase 6 evidence:** A demonstrable full-stack TaskFlow application with a clearly documented AI-assisted feature.
+I will measure progress through working code, solved problems, projects, debugging ability and the ability to explain what I build.
 
----
+**My objective is not just to get a job. My objective is to become an engineer who can contribute, adapt and grow in the software industry.**
 
-# 4. Main Portfolio Project — TaskFlow
-
-## Project objective
-
-Build a task management application that demonstrates practical Java Full Stack development.
-
-### Core features
-- Create, view, update and delete tasks.
-- Assign task priority and status.
-- Search and filter tasks.
-- Persist tasks in MySQL.
-- Connect frontend to backend using REST APIs.
-- Validate input and handle errors.
-- Add an AI-assisted task breakdown or description feature.
-
-### Architecture
-
-Browser / React Frontend  
-↓ HTTP / JSON  
-Spring Boot REST API  
-↓  
-Service Layer  
-↓  
-Spring Data JPA  
-↓  
-MySQL Database
-
-AI feature: Spring Boot service → external LLM API → validated response → frontend.
-
-### Development stages
-1. Requirements and feature scope.
-2. Database design.
-3. Backend implementation.
-4. REST API testing.
-5. Frontend development.
-6. Frontend-backend integration.
-7. AI feature integration.
-8. Testing and debugging.
-9. Deployment and documentation.
-
-Build the core application first. AI is an additional feature, not a substitute for understanding backend development.
-
----
-
-# 5. Weekly Professional Development Habits
-
-Every week:
-- Write code without copying complete solutions.
-- Review previous mistakes.
-- Debug at least two intentional or naturally occurring errors.
-- Explain one technical concept aloud.
-- Commit working changes to GitHub.
-- Update project documentation.
-- Practise reading requirements and breaking them into tasks.
-
-Learn workplace practices:
-- Understand task requirements before coding.
-- Ask clear questions when requirements are unclear.
-- Report blockers early.
-- Use meaningful Git commit messages.
-- Test changes before declaring them complete.
-- Never claim a feature works without testing it.
-
----
-
-# 6. Free Learning Resources
-
-| Resource | Use |
-|---|---|
-| [Infosys Springboard](https://infyspringboard.onwingspan.com/) | Java and programming fundamentals |
-| [Dev.java](https://dev.java/learn/) | Official Java learning |
-| [Oracle Java Documentation](https://docs.oracle.com/en/java/) | Java reference |
-| [Take U Forward](https://takeuforward.org/) | DSA concepts and practice |
-| [W3Schools SQL](https://www.w3schools.com/sql/) | SQL basics |
-| [MySQL Documentation](https://dev.mysql.com/doc/) | MySQL reference |
-| [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn_web_development) | HTML, CSS and JavaScript |
-| [Spring Guides](https://spring.io/guides) | Spring Boot learning |
-| [React Learn](https://react.dev/learn) | React fundamentals |
-| [Git Book](https://git-scm.com/book/en/v2) | Git fundamentals |
-| [GitHub Skills](https://skills.github.com/) | GitHub workflows |
-| [Postman Learning Center](https://learning.postman.com/) | API testing |
-| [JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/) | Java testing |
-
-Reading and learning access is free. Some platforms may offer optional paid services or certificates; they are not required for this plan.
-
----
-
-# 7. Completion Criteria
-
-Do not mark a topic complete merely because a video was watched.
-
-A topic is complete when I can:
-- Explain it in simple language.
-- Write a working example independently.
-- Test normal and edge cases.
-- Identify and fix a bug.
-- Answer basic interview questions about it.
-- Use it in a practical project.
-
-### Day-90 readiness checklist
-
-- [ ] I can independently write Java methods and solve basic problems.
-- [ ] I understand OOP and Java Collections.
-- [ ] I can solve basic searching and sorting problems.
-- [ ] I can write SQL queries and understand joins.
-- [ ] I can connect Java to MySQL.
-- [ ] I understand HTML, CSS and JavaScript fundamentals.
-- [ ] I can create a basic React interface.
-- [ ] I can build REST APIs using Spring Boot.
-- [ ] I can connect Spring Boot to MySQL.
-- [ ] I can test APIs using Postman.
-- [ ] I understand basic testing and debugging.
-- [ ] I can integrate an external AI API safely.
-- [ ] I can use Git and GitHub for project development.
-- [ ] I can explain my project architecture and design decisions.
-- [ ] I can demonstrate my working application.
-
----
-
-# 8. GitHub Daily Progress Format
-
-For every study day, record:
-
-**Day:**  
-**Date:**  
-**Topics learned:**  
-**Code written:**  
-**Problems solved:**  
-**Bug encountered:**  
-**How I fixed it:**  
-**What I can explain independently:**  
-**What remains unclear:**  
-**Git commit:**  
-
-Example commit messages:
-- `Day 01: revise Java methods and return values`
-- `Day 08: practise Java array traversal`
-- `Day 35: implement Student Management System`
-- `Day 56: connect Java application with MySQL`
-
----
-
-# 9. Final Commitment
-
-My objective is not to finish 90 days of tutorials.
-
-My objective is to become capable of understanding requirements, writing code, debugging problems, building features, testing applications, collaborating through Git and explaining my technical decisions.
-
-**Strong foundations create long-term opportunities.**
-
-I will measure progress through working code, projects, independent problem-solving and technical understanding — not the number of videos or certificates completed.
 
 
 
